@@ -1,4 +1,7 @@
 {
-  "version": "3.52",
-  "notes": "耐久用完自動換裝、鍊金可只做瓶子、設定視窗深色自動配色、帳號在別處登入會自動停止並通知、王國評選總結算自動關閉。更新方式見安裝說明。"
+  "version": "3.53",
+  "notes": "耐久用完自動換裝、鍊金可只做瓶子、設定深色自動配色、帳號在別處登入會停止並通知、王國評選總結算自動關閉；新增線上自動更新。",
+  "url": "https://github.com/awen0727/tosn-update/releases/download/v3.53/TOSN-share-v3.53.zip",
+  "sha256": "87e1e93caef3a3e5ce155a2c0e6089b86360494f49213881fd97155844f7e13a",
+  "sig": "y07EYP9Mus8QcCyIiyD1NjVr1DSLLiIk9N-sRXb6bwXVPe-T98Xt1KpvhsF4hnAQq9uDiXoPWIxnXuSvmgxFBQ=="
 }
