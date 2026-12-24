@@ -1,7 +1,7 @@
 {
-  "version": "3.55",
-  "notes": "手藝裝備自動換裝改進：第一件備用裝備耐久不夠全新時，會逐件點開看耐久，挑到全新或剩 40% 以上的那件才按替換（原本只試第一件、剛好是用過的就卡在裝備說明視窗）。",
-  "url": "https://github.com/awen0727/tosn-update/releases/download/v3.55/TOSN-share-v3.55.zip",
-  "sha256": "fd9e13e666b2e9dc5c2cd984f1d181582441771bf2685be9872b9aedfff5abcd",
-  "sig": "60mTjuTmowbw4CoJPZeotxPcTTLpE9qNgUxGoNIaIP409eYug5G2LNA0I6AUg5c1QxwiLTjN_sS4SF3FU9MQDw=="
+  "version": "3.56",
+  "notes": "修正手藝裝備一直換不了：頭巾沒備用時改去換有備用的護腕；耐久提示在採集助手面板與製作中也按更換",
+  "url": "https://github.com/awen0727/tosn-update/releases/download/v3.56/TOSN-share-v3.56.zip",
+  "sha256": "bb45592bfdfe02bf4a1b11d43f30beded89364aab9a3ef18c82635dc1376577b",
+  "sig": "NwgZ4gvSwY64Ce-RwelBt50_GMjIoI6qvnpjfGC5DUpk2tXsbLTc133UE1vsIUtisYCVoXCq_8ZcImsY_sMHBg=="
 }
