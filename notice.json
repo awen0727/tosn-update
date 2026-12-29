@@ -1,7 +1,7 @@
 {
-  "version": "3.58",
-  "notes": "v3.58：新增使用回報——分享版開啟時送一筆（機器碼＋版本＋時間，非個資）到分享者的統計端點，讓分享者知道有幾台在用。射後不理、不影響採集／製作。",
-  "url": "https://github.com/awen0727/tosn-update/releases/download/v3.58/TOSN-share-v3.58.zip",
-  "sha256": "3b0ec5b26eb42a3cf367cfc46e121cf39e863d5366c1f62388566ff913971b44",
-  "sig": "6KaGPnS2Pagh9risSVc4T8C5Z245PStfrcHn2spCaK-xNcZpTL46YE7cJSdXSpRUCYpFvVyWsbhxbJU9qRR2DA=="
+  "version": "3.59",
+  "notes": "ld1 新增 4 個工匠配方：碧綠圓珠、防水工具盒、海床布卷、碧綠長管（中間材料鏈，每輪自動先做中間材料再做成品）。",
+  "url": "https://github.com/awen0727/tosn-update/releases/download/v3.59/TOSN-share-v3.59.zip",
+  "sha256": "4a048bd6bd4d3f7dadd7ab6db4ea18aed636bb0eeb24f5e9f3256049cc33056d",
+  "sig": "yDkhLM_onGoISuxyqTLMvq3ueRrpJDmwUju-yUcSPd-qR3oL1zpHf77FioaMsDCw7hyrCzxrsi_t4XLclINhAA=="
 }
