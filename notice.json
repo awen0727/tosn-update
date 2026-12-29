@@ -1,7 +1,7 @@
 {
-  "version": "3.57",
-  "notes": "v3.57：①修正配方名稱偶發讀成 None（碧綠石板被跳過一輪），讀名稱改為連續兩張一致才採用。②移除緊急停止功能（意義不大），停止改由全部停止／各台停止負責。",
-  "url": "https://github.com/awen0727/tosn-update/releases/download/v3.57/TOSN-share-v3.57.zip",
-  "sha256": "6ba5ef596de11e94301c7560a806ff16bde7e88ebac00ac548a37c8e5c73157f",
-  "sig": "RPUy4T8S3w9W_GauNi4SFy7YFycC2AKQq2gzIsrZujuQkslH15FLucReQ0dNwfEpX7bM1nAds-f1uu0TL_TSCw=="
+  "version": "3.58",
+  "notes": "v3.58：新增使用回報——分享版開啟時送一筆（機器碼＋版本＋時間，非個資）到分享者的統計端點，讓分享者知道有幾台在用。射後不理、不影響採集／製作。",
+  "url": "https://github.com/awen0727/tosn-update/releases/download/v3.58/TOSN-share-v3.58.zip",
+  "sha256": "3b0ec5b26eb42a3cf367cfc46e121cf39e863d5366c1f62388566ff913971b44",
+  "sig": "6KaGPnS2Pagh9risSVc4T8C5Z245PStfrcHn2spCaK-xNcZpTL46YE7cJSdXSpRUCYpFvVyWsbhxbJU9qRR2DA=="
 }
