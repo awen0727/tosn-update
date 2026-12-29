@@ -1,7 +1,7 @@
 {
-  "version": "3.56",
-  "notes": "修正手藝裝備一直換不了：頭巾沒備用時改去換有備用的護腕；耐久提示在採集助手面板與製作中也按更換",
-  "url": "https://github.com/awen0727/tosn-update/releases/download/v3.56/TOSN-share-v3.56.zip",
-  "sha256": "bb45592bfdfe02bf4a1b11d43f30beded89364aab9a3ef18c82635dc1376577b",
-  "sig": "NwgZ4gvSwY64Ce-RwelBt50_GMjIoI6qvnpjfGC5DUpk2tXsbLTc133UE1vsIUtisYCVoXCq_8ZcImsY_sMHBg=="
+  "version": "3.57",
+  "notes": "v3.57：①修正配方名稱偶發讀成 None（碧綠石板被跳過一輪），讀名稱改為連續兩張一致才採用。②移除緊急停止功能（意義不大），停止改由全部停止／各台停止負責。",
+  "url": "https://github.com/awen0727/tosn-update/releases/download/v3.57/TOSN-share-v3.57.zip",
+  "sha256": "6ba5ef596de11e94301c7560a806ff16bde7e88ebac00ac548a37c8e5c73157f",
+  "sig": "RPUy4T8S3w9W_GauNi4SFy7YFycC2AKQq2gzIsrZujuQkslH15FLucReQ0dNwfEpX7bM1nAds-f1uu0TL_TSCw=="
 }
