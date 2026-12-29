@@ -1,7 +1,7 @@
 {
-  "version": "3.59",
-  "notes": "ld1 新增 4 個工匠配方：碧綠圓珠、防水工具盒、海床布卷、碧綠長管（中間材料鏈，每輪自動先做中間材料再做成品）。",
-  "url": "https://github.com/awen0727/tosn-update/releases/download/v3.59/TOSN-share-v3.59.zip",
-  "sha256": "4a048bd6bd4d3f7dadd7ab6db4ea18aed636bb0eeb24f5e9f3256049cc33056d",
-  "sig": "yDkhLM_onGoISuxyqTLMvq3ueRrpJDmwUju-yUcSPd-qR3oL1zpHf77FioaMsDCw7hyrCzxrsi_t4XLclINhAA=="
+  "version": "3.60",
+  "notes": "新增單一執行鎖：避免同時開兩個 TOSN 對同一台模擬器重複送點擊（第二次開會跳提示並自動關閉）。",
+  "url": "https://github.com/awen0727/tosn-update/releases/download/v3.60/TOSN-share-v3.60.zip",
+  "sha256": "d2c39d77189569c791cf46819a0648291fcb96045a5471d98b20e4f826e75290",
+  "sig": "yv-MZquvFE5x7JDHhwZk9L-IMu3yDeDT0fjwTlnMsXVzUDlw1FedTmBxs92mfrDTgrER-KR_YfGzJtHEbMEkDQ=="
 }
